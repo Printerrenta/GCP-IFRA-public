@@ -69,7 +69,7 @@ resource "google_cloud_scheduler_job" "accounting" {
   project          = var.project_id
   region           = var.region
   name             = "${each.key}-accounting-tick"
-  schedule         = "* * * * *"
+  schedule         = local.database_maintenance_schedule
   time_zone        = "UTC"
   attempt_deadline = "120s"
   retry_config { retry_count = 3 }

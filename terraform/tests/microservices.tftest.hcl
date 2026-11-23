@@ -113,6 +113,10 @@ run "private_accounting_plan" {
     error_message = "Accounting needs its own topics, authenticated subscriptions and private durable heartbeats."
   }
   assert {
+    condition     = google_cloud_scheduler_job.outbox[0].schedule == "0 */2 * * *" && google_cloud_scheduler_job.outbox[0].time_zone == "UTC" && alltrue([for job in google_cloud_scheduler_job.accounting : job.schedule == "0 */2 * * *" && job.time_zone == "UTC"])
+    error_message = "Rental, metering, and billing must run together every two hours in UTC."
+  }
+  assert {
     condition     = length(google_cloud_run_v2_service_iam_member.micro) == 21 && alltrue([for s in google_pubsub_subscription.accounting : s.dead_letter_policy[0].max_delivery_attempts == 10])
     error_message = "All service invocation edges and dead-letter policies must remain scoped."
   }

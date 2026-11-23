@@ -36,6 +36,9 @@ variable "service_database_secret_versions" {
   }
 }
 locals {
+  # Align database maintenance so Neon can suspend between runs.
+  database_maintenance_schedule = "0 */2 * * *"
+
   micro_accounts = var.microservices_enabled ? setunion(toset(["gateway", "identity", "rental", "documents", "notifications", "pubsub-push", "outbox-scheduler"]), local.accounting_services) : toset([])
   micro_services = var.microservices_enabled ? setunion(toset(["identity", "rental", "documents", "notifications"]), local.accounting_services) : toset([])
   micro_secrets = { for key in local.micro_services : key => merge({
@@ -231,7 +234,7 @@ resource "google_cloud_scheduler_job" "outbox" {
   project          = var.project_id
   region           = var.region
   name             = "rental-outbox-dispatch"
-  schedule         = "* * * * *"
+  schedule         = local.database_maintenance_schedule
   time_zone        = "UTC"
   attempt_deadline = "120s"
   retry_config { retry_count = 3 }

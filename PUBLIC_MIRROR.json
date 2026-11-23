@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/GCP-IFRA",
-  "sourceCommit": "04eab3b53c1e63ab6816c9bad711f48723153630",
+  "sourceCommit": "8fe62c90ea71d03c9ae613c8686436bd9a586759",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -27,7 +27,7 @@
     },
     {
       "path": "terraform/accounting.tf",
-      "sha256": "c0e8b7f6e464344ca401216eda4e221c43dffe887b96857b1bbb74037bf95c4f"
+      "sha256": "19ab98905be5cc5364fc63815cf65c6c2f456eac54dc58fb213b318f7f0f4e0b"
     },
     {
       "path": "terraform/configuration.tf",
@@ -43,7 +43,7 @@
     },
     {
       "path": "terraform/microservices.tf",
-      "sha256": "4a181520e02717a014b67c9714847bc2a29c7175d61a41ebd4bcc34cc1fb8a47"
+      "sha256": "bfb772471ed41f705248c3ece70ce6cbc7256018a63241dae230027f3692af48"
     },
     {
       "path": "terraform/modules/artifact-registry/main.tf",
@@ -71,7 +71,7 @@
     },
     {
       "path": "terraform/tests/microservices.tftest.hcl",
-      "sha256": "59edca9b513ac72977a2ef6b8983d2ada66569ec4ddbaa11678f078d5979a2d0"
+      "sha256": "f6db493657043273f7a319d387f6bfbc67a9aef9e5444aa2068fb04c4d79bfc2"
     },
     {
       "path": "terraform/variables.tf",
