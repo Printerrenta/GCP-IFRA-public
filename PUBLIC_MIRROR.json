@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/GCP-IFRA",
-  "sourceCommit": "8fe62c90ea71d03c9ae613c8686436bd9a586759",
+  "sourceCommit": "062a0975ec1c993db8657324f7cc7b878b35b326",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
