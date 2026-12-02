@@ -5,7 +5,9 @@ See the [system overview](https://github.com/Printerrenta/PSI-BE-public).
 
 ```mermaid
 flowchart LR
-  Images[Independent service images] --> Run[Private Cloud Run services]
+  Images[Independent service images] --> Gateway[Cloud Run API gateway]
+  Images --> Run[Private domain services]
+  Gateway --> Run
   Scheduler[Scheduler] --> Run
   Run --> PubSub[Pub/Sub]
   PubSub --> Run
