@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "Printerrenta/GCP-IFRA",
+  "sourceCommit": "790df4e33de18ec4289b2c43246656f44a9e349c",
+  "sourceBranch": "main",
+  "history": "Independent public snapshots; no private Git history",
+  "files": [
+    {
+      "path": ".github/workflows/public-safety.yml",
+      "sha256": "b2496e36f4d1ef71234ffe5b349a9c449a8f45c575de594b23a41ddb3badebf7"
+    },
+    {
+      "path": ".github/workflows/terraform.yml",
+      "sha256": "1f37c804e42c20600a7cf1135ec4ab20922216558386bc125df6e52461fc37d0"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "1e995d16a3bfd748b002e0b7cbbc607236e21d36e424c48601aff933129fdc42"
+    },
+    {
+      "path": "README.md",
+      "sha256": "efd9a23e76b98d7176019960d18161647f26b27103d07089f9c2b9e0c2f37c59"
+    },
+    {
+      "path": "terraform/.terraform.lock.hcl",
+      "sha256": "921c40023b2b35ab4b135af112a8a4ce545ff0a9d93015852cd224b6bc2fc69d"
+    },
+    {
+      "path": "terraform/accounting.tf",
+      "sha256": "19ab98905be5cc5364fc63815cf65c6c2f456eac54dc58fb213b318f7f0f4e0b"
+    },
+    {
+      "path": "terraform/configuration.tf",
+      "sha256": "c2c277a34dcb205f6e4121b340cef6c828b196c995cbfd693ef5c49855e9652d"
+    },
+    {
+      "path": "terraform/delivery.tf",
+      "sha256": "e6166d5942a03b2cc144414cea59af64fbea9d4028782d76eda1fe7511d3bfc0"
+    },
+    {
+      "path": "terraform/main.tf",
+      "sha256": "8dce38c3cf3a91d19823f8948f7f57673afc9179315143855ab486b2712d25b3"
+    },
+    {
+      "path": "terraform/microservices.tf",
+      "sha256": "bfb772471ed41f705248c3ece70ce6cbc7256018a63241dae230027f3692af48"
+    },
+    {
+      "path": "terraform/modules/artifact-registry/main.tf",
+      "sha256": "99783e7156a0ed5e87f81c9942b45b8645c8a11cdc1bfe67002900ebf31fbea1"
+    },
+    {
+      "path": "terraform/modules/artifact-registry/outputs.tf",
+      "sha256": "478d8255be6bfbb0ecde8ca463b2a79ce726da8664e7f3a45b681d6c9b79dc93"
+    },
+    {
+      "path": "terraform/modules/artifact-registry/variables.tf",
+      "sha256": "0b34ff6c4e525cc8400cd9daec6518f21ee44c69acd18ba967f46fb0e4df96d8"
+    },
+    {
+      "path": "terraform/modules/cloud-run/main.tf",
+      "sha256": "cbe7859ed24d0caf8aff6dd503b4dbb6cba409db5d3f7dccf09f270d93de4d5d"
+    },
+    {
+      "path": "terraform/modules/cloud-run/outputs.tf",
+      "sha256": "fe9f12cf46681b41e98ea5e42942563eb30d3c8128913e8c20cc6d0d9d929e72"
+    },
+    {
+      "path": "terraform/modules/cloud-run/variables.tf",
+      "sha256": "063d0ea7b7053ab4ee3c34fda2cbc92c66a67363d240c07245a7f5818a0d8652"
+    },
+    {
+      "path": "terraform/tests/microservices.tftest.hcl",
+      "sha256": "f6db493657043273f7a319d387f6bfbc67a9aef9e5444aa2068fb04c4d79bfc2"
+    },
+    {
+      "path": "terraform/variables.tf",
+      "sha256": "1efb467ad88aa6e1ebbd1877900422c83911a3b8499bb1ee83c4997314e6670e"
+    }
+  ],
+  "byteIdenticalSourceFiles": [
+    ".gitignore",
+    "terraform/.terraform.lock.hcl",
+    "terraform/accounting.tf",
+    "terraform/configuration.tf",
+    "terraform/delivery.tf",
+    "terraform/main.tf",
+    "terraform/microservices.tf",
+    "terraform/modules/artifact-registry/main.tf",
+    "terraform/modules/artifact-registry/outputs.tf",
+    "terraform/modules/artifact-registry/variables.tf",
+    "terraform/modules/cloud-run/main.tf",
+    "terraform/modules/cloud-run/outputs.tf",
+    "terraform/modules/cloud-run/variables.tf",
+    "terraform/variables.tf"
+  ],
+  "executableFiles": [],
+  "omittedCategories": [
+    "production deployment settings",
+    "private release evidence",
+    "credentials",
+    "private Git history",
+    "publisher credentials and workflow"
+  ]
+}
