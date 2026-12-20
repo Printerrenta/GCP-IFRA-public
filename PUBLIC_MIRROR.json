@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/GCP-IFRA",
-  "sourceCommit": "2dd8eccf3d9f5245beaad6f600dd1d735d0bd985",
+  "sourceCommit": "9411d3048d58047de73aba505b8e722fd7de4633",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -40,6 +40,10 @@
     {
       "path": "terraform/main.tf",
       "sha256": "8dce38c3cf3a91d19823f8948f7f57673afc9179315143855ab486b2712d25b3"
+    },
+    {
+      "path": "terraform/maintenance.tf",
+      "sha256": "d2cc3b20e225b3ccab7d90a632f22aa66d57e48dcd7509da5d6ba1c8e018a0a4"
     },
     {
       "path": "terraform/microservices.tf",
@@ -85,6 +89,7 @@
     "terraform/configuration.tf",
     "terraform/delivery.tf",
     "terraform/main.tf",
+    "terraform/maintenance.tf",
     "terraform/microservices.tf",
     "terraform/modules/artifact-registry/main.tf",
     "terraform/modules/artifact-registry/outputs.tf",
